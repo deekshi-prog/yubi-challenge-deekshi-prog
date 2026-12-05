@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==69.5.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-engine"
+version = "1.0.0"
+description = "Deterministic, high-throughput fixed-income bond pricing, schedule, risk, and demand elasticity engine."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.5.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

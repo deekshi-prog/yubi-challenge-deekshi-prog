@@ -1,0 +1,90 @@
+[
+  {
+    "bond_id": "IN-GSEC-2034-FIXED",
+    "bond_type": "FIXED",
+    "issue_date": "2024-06-15",
+    "maturity_date": "2034-06-15",
+    "face_value": 100.0,
+    "coupon_rate": 0.0718,
+    "frequency": "SEMI_ANNUAL",
+    "day_count": "30/360_US",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "stub_type": "AUTO_BACKWARD",
+    "rating": "SOV"
+  },
+  {
+    "bond_id": "YUBI-AAA-2029-ZERO",
+    "bond_type": "ZERO_COUPON",
+    "issue_date": "2025-01-10",
+    "maturity_date": "2029-01-10",
+    "face_value": 100.0,
+    "coupon_rate": 0.0,
+    "frequency": "ZERO",
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "rating": "AAA"
+  },
+  {
+    "bond_id": "YUBI-AA-2031-STEPUP",
+    "bond_type": "STEP_UP",
+    "issue_date": "2025-03-31",
+    "maturity_date": "2031-03-31",
+    "face_value": 100.0,
+    "coupon_rate": 0.0785,
+    "frequency": "SEMI_ANNUAL",
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "end_of_month": true,
+    "rating": "AA",
+    "step_up_schedule": [
+      {"effective_date": "2027-03-31", "rate": 0.0845},
+      {"effective_date": "2029-03-31", "rate": 0.0910}
+    ]
+  },
+  {
+    "bond_id": "INFRA-A-2030-AMORT",
+    "bond_type": "AMORTIZING",
+    "issue_date": "2025-07-01",
+    "maturity_date": "2030-07-01",
+    "face_value": 1000.0,
+    "coupon_rate": 0.0875,
+    "frequency": "QUARTERLY",
+    "day_count": "ACT/365F",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "rating": "A",
+    "amortization_schedule": [
+      {"payment_date": "2027-07-01", "fraction": 0.25},
+      {"payment_date": "2028-07-01", "fraction": 0.25},
+      {"payment_date": "2029-07-01", "fraction": 0.25}
+    ]
+  },
+  {
+    "bond_id": "NBFC-BBB-2028-FRN",
+    "bond_type": "FLOATING",
+    "issue_date": "2025-10-15",
+    "maturity_date": "2028-10-15",
+    "face_value": 100.0,
+    "coupon_rate": 0.0680,
+    "frequency": "QUARTERLY",
+    "day_count": "ACT/360",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "rating": "BBB",
+    "floating_spread_bps": 215.0,
+    "floating_floor": 0.065,
+    "floating_cap": 0.125
+  },
+  {
+    "bond_id": "GILT-STUB-EXDIV-2029",
+    "bond_type": "FIXED",
+    "issue_date": "2026-04-20",
+    "maturity_date": "2029-12-15",
+    "face_value": 100.0,
+    "coupon_rate": 0.0750,
+    "frequency": "SEMI_ANNUAL",
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "PRECEDING",
+    "stub_type": "SHORT_FIRST",
+    "ex_dividend_days": 14,
+    "rating": "AAA"
+  }
+]

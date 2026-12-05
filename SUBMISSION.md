@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** KOTHA LAKSHMI DEEKSHITHA
 **Institution & Roll Identifier:** VELLORE INSTITUTE OF TECHNOLOGY (AMARAVTHI) | 23bce20012
-**GitHub Repository Link:** [FILL IN: Public GitHub Repository URL]
-**Target Commit Hash:** [FILL IN: Exact 7-to-40 character Git SHA]
+**GitHub Repository Link:** https://github.com/deekshi-prog/yubi-challenge-deekshi-prog
+**Target Commit Hash:** 40097ce6a7080e49f2701afe9df068e86b29981a
 
 ---
 
